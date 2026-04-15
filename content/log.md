@@ -119,3 +119,66 @@ Key additions:
 - AWS S3 Files: object storage as file system
 - DESIGN.md pattern for AI-driven UI generation
 - Gemini interactive visualization capability
+
+## [2026-04-15] ingest | Batch scribe ingest (4 new sources)
+
+Sources ingested:
+1. `martin-fowler-kent-beck-frameworks-for-r-4e0d42d2.md` — Fowler & Beck on AI, craft, agile parallels
+2. `from-ides-to-ai-agents-with-steve-yegge-d2ba9314.md` — Yegge's 8 AI adoption levels, Gas Town, big tech decline
+3. `nvidia-releases-aitune-the-toolkit-that-72e373b5.md` — NVIDIA AITune inference backend auto-selection
+4. `andrej-karpathy-killed-rag-or-did-he-the-362fe9a0.md` — LLM Wiki vs RAG analysis, community reactions
+
+Skipped (already ingested): 13 files from prior sessions
+
+Pages created (4):
+- `wiki/sources/fowler-beck-ai-software-engineering.md`
+- `wiki/sources/steve-yegge-ides-to-ai-agents.md`
+- `wiki/sources/nvidia-aitune-inference-backend.md`
+- `wiki/sources/karpathy-llm-wiki-vs-rag.md`
+
+Pages updated (4):
+- `wiki/concepts/llm-wiki.md` — added RAG comparison table, link to new source
+- `wiki/glossary.md` — added RAG, Vibe Coding terms
+- `wiki/overview.md` — updated counts, themes, key themes expanded
+- `wiki/index.md` — all new pages cataloged
+
+Key additions:
+- Software engineering craft cluster: Fowler/Beck/Yegge perspectives on AI's impact
+- NVIDIA AITune: inference optimization tooling
+- LLM Wiki vs RAG: meta-analysis of this wiki's own pattern
+- Vibe coding and "vampiric effect" concepts
+
+## [2026-04-15] lint | Second lint pass
+
+Pages read: all 31 wiki pages
+
+Issues found (7):
+1. Broken link `[[gemini]]` in `gemini-3d-interactive-charts.md`
+2. Broken link `[[nvidia-aitune]]` in `nvidia-aitune-inference-backend.md`
+3. Broken link `[[aws-s3-files]]` in `amazon-s3-files-launch.md`
+4. Glossary missing: TDD, TensorRT, Gas Town, Orchestrator, LARRDIS, PRS Legislative Research
+5. Missing concept page for India policy cluster (3 orphaned sources)
+6. Missing concept page for software engineering craft cluster (3 sources)
+7. 6 orphaned source pages with no inbound links
+
+Fixes applied (all):
+- Created `wiki/products/gemini.md`
+- Created `wiki/products/nvidia-aitune.md`
+- Removed broken `[[aws-s3-files]]` link from `amazon-s3-files-launch.md`
+- Added Gas Town, LARRDIS, Orchestrator, PRS Legislative Research, TDD, TensorRT to `wiki/glossary.md`
+- Created `wiki/concepts/india-policy.md`
+- Created `wiki/concepts/ai-software-engineering.md`
+- Added inbound links to all orphaned sources from `wiki/overview.md`
+- Updated `wiki/index.md` with 4 new pages
+
+No contradictions found.
+
+## [2026-04-15] query | AI's impact on software engineering
+
+Pages consulted: ai-software-engineering, fowler-beck-ai-software-engineering, steve-yegge-ides-to-ai-agents
+Output filed: yes — `wiki/analyses/ai-impact-software-engineering.md`
+
+## [2026-04-15] query | Token burn proxy + misaligned incentives deep dive
+
+Pages consulted: ai-impact-software-engineering, fowler-beck-ai-software-engineering, steve-yegge-ides-to-ai-agents
+Output filed: yes — appended to `wiki/analyses/ai-impact-software-engineering.md`

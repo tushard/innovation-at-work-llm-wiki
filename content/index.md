@@ -48,6 +48,10 @@ Each entry follows this format:
 | [[west-bengal-economic-decline]] | Structural analysis of West Bengal's fall from 27% to 5.6% of India's industrial output | 2026-04-15 |
 | [[amazon-s3-files-launch]] | AWS S3 Files — mount S3 buckets as file systems with NFS access | 2026-04-15 |
 | [[awesome-design-md]] | DESIGN.md files for AI agents to generate brand-consistent UI | 2026-04-15 |
+| [[fowler-beck-ai-software-engineering]] | Fowler & Beck on AI magnitude, craft, agile parallels, pair programming with agents | 2026-04-15 |
+| [[steve-yegge-ides-to-ai-agents]] | Yegge's 8 AI adoption levels, vampiric burnout, Gas Town orchestrator, big tech decline | 2026-04-15 |
+| [[nvidia-aitune-inference-backend]] | NVIDIA AITune — auto-selects fastest PyTorch inference backend (TensorRT, TorchAO, etc.) | 2026-04-15 |
+| [[karpathy-llm-wiki-vs-rag]] | LLM Wiki as compiled knowledge vs RAG; community reactions; enterprise scalability limits | 2026-04-15 |
 
 ---
 
@@ -68,6 +72,8 @@ Each entry follows this format:
 | [[openai]] | OpenAI — ChatGPT/GPT family; consumer AI leader facing enterprise displacement | 2026-04-14 |
 | [[gaik-toolkit]] | Python toolkit for GenAI solutions; includes TranscriptEnhancer for ASR | 2026-04-14 |
 | [[langchain-deep-agents]] | LangChain's agent framework with async subagents and Agent Protocol | 2026-04-15 |
+| [[gemini]] | Google's LLM family; Gemini 3 matches GPT-5 on reasoning; interactive visualizations | 2026-04-15 |
+| [[nvidia-aitune]] | NVIDIA's open-source inference backend auto-selection toolkit for PyTorch | 2026-04-15 |
 
 ---
 
@@ -85,6 +91,8 @@ Each entry follows this format:
 | [[llm-wiki]] | Karpathy's pattern for AI-maintained personal knowledge bases | 2026-04-14 |
 | [[community-notes]] | X's crowdsourced fact-checking feature and its structural limitations | 2026-04-14 |
 | [[python-automation]] | Python-based business process automation patterns and principles | 2026-04-14 |
+| [[india-policy]] | India policy cluster — legislative capacity, economic history, geopolitics | 2026-04-15 |
+| [[ai-software-engineering]] | Synthesis of Fowler/Beck/Yegge on AI's impact on software craft and teams | 2026-04-15 |
 
 ---
 
@@ -96,7 +104,9 @@ Each entry follows this format:
 
 ## Analyses
 
-*(Empty — file your first query answer here to start compounding.)*
+| Page | Summary | Updated |
+|---|---|---|
+| [[ai-impact-software-engineering]] | AI's impact on software engineering — challenges and actionable insights | 2026-04-15 |
 
 ---
 

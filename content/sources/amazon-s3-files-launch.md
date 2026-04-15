@@ -72,5 +72,4 @@ Available in all commercial AWS regions. Pricing: storage used + small file read
 
 ## Related Pages
 
-- [[aws-s3-files]] — feature page *(candidate for creation)*
 - [[glossary]] — NFS, S3, EFS

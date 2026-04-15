@@ -70,6 +70,10 @@ Each entry follows this format:
 : The process of reading a raw source document and creating/updating wiki pages from it.
 - See also: [[llm-wiki]]
 
+**LARRDIS**
+: Library and Reference, Research, Documentation and Information Service — India's Parliament's research arm. 231 sanctioned posts, only 176 filled; shared across 788 members. Produces background notes but not bill-by-bill analytical briefs.
+- See also: [[india-mps-legislative-research-gap]], [[india-policy]]
+
 **Levenshtein Distance**
 : Minimum number of single-character edits (insertions, deletions, substitutions) to transform one string into another. Used for spelling error detection in ASR evaluation.
 - See also: [[asr-post-processing]]
@@ -98,9 +102,28 @@ Each entry follows this format:
 : A protocol for accessing files over a network as if they were local. Amazon S3 Files supports NFS v4.1+ operations.
 - See also: [[amazon-s3-files-launch]]
 
+**Orchestrator** *(agent orchestrator)*
+: A system that coordinates multiple AI agents, routing tasks, managing context, and collecting results. Examples: Gas Town (Yegge), LangChain Deep Agents, Claude Managed Agents.
+- See also: [[langchain-deep-agents]], [[claude-managed-agents]], [[steve-yegge-ides-to-ai-agents]]
+
+**PRS Legislative Research**
+: A 23-person nonprofit (founded 2005) that provides independent analytical capacity to ~300 Indian MPs. The most effective parliamentary research resource in India — but privately funded, not state-built.
+- See also: [[india-mps-legislative-research-gap]], [[india-policy]]
+
+**RAG** *(Retrieval-Augmented Generation)*
+: A pattern where an LLM retrieves relevant document chunks at query time to augment its response. Stateless — no memory between queries. Contrast with [[llm-wiki]] which compiles knowledge at ingest time.
+
 **Responsible Scaling Policy**
 : Anthropic's published commitment governing how it scales AI capabilities. Enterprise compliance teams reference it in procurement.
 - See also: [[anthropic]]
+
+**TDD** *(Test-Driven Development)*
+: A software development practice where tests are written before code. Advocated by Kent Beck. Increasingly relevant in the AI era — good tests help agents verify their own output.
+- See also: [[fowler-beck-ai-software-engineering]]
+
+**TensorRT**
+: NVIDIA's inference optimization library for deep learning models. Offers peak performance on NVIDIA hardware but requires ONNX export. One of the backends auto-selected by AITune.
+- See also: [[nvidia-aitune]], [[nvidia-aitune-inference-backend]]
 
 **TranscriptEnhancer**
 : Python class in the GAIK toolkit implementing the 2-pass LLM transcript enhancement pipeline.
@@ -110,9 +133,17 @@ Each entry follows this format:
 : A plain-text markdown file defining a project's visual design system (colors, typography, components, layout). Introduced by Google Stitch. AI coding agents read it to generate brand-consistent UI without Figma exports or special tooling.
 - See also: [[awesome-design-md]]
 
+**Gas Town**
+: An open-source AI agent orchestrator built by Steve Yegge. Architecture: one "mayor" agent the user talks to, which fires off worker agents (polecats for min-context tasks, crew for max-context). Named to move the Overton window on agent orchestration.
+- See also: [[steve-yegge-ides-to-ai-agents]]
+
 **Hormuz Strait**
 : Strategic waterway connecting the Persian Gulf to the Gulf of Oman. A significant portion of global oil trade passes through it. Closure or blockade has major implications for global oil prices and supply chains.
 - See also: [[us-iran-ceasefire-negotiations]]
+
+**Vibe Coding**
+: A style of software development where the developer directs AI agents at a high level, reviewing outputs rather than writing code line-by-line. Term popularized by Steve Yegge and others in 2025-26.
+- See also: [[steve-yegge-ides-to-ai-agents]]
 
 **WER** *(Word Error Rate)*
 : `(Substitutions + Deletions + Insertions) / Total reference words × 100%`. Primary metric for ASR quality. Lower is better.

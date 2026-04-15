@@ -17,6 +17,16 @@ A pattern for using AI agents to build and maintain personal knowledge bases, or
 
 Instead of AI searching raw documents on every query (and forgetting between sessions), the AI reads sources once and builds a persistent, structured wiki that compounds over time.
 
+## RAG vs LLM Wiki
+
+| | RAG | LLM Wiki |
+|---|---|---|
+| Operation | Retrieval at query time | Compilation at ingest time |
+| Knowledge state | Stateless | Persistent, compounds |
+| Analogy | Search engine | Encyclopedia |
+
+See [[karpathy-llm-wiki-vs-rag]] for full community analysis and enterprise scalability discussion.
+
 ## Architecture
 
 - **raw/** — immutable source documents
